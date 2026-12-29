@@ -1,6 +1,6 @@
 import Foundation
 
-/// Handles on-device and optional cloud translation.
+/// Main translation service (on-device + optional cloud).
 final class TranslationService {
     // Translation logic
 }
