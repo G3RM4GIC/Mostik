@@ -1,8 +1,8 @@
 # Mostik – live translation, offline first
 
-Mostik (Russian for "little bridge") listens, writes along, translates and speaks, by default German ↔ Russian. After the language packs are installed it works without internet.
+Mostik (Russian for "little bridge") listens, writes along, translates and speaks, by default German ↔ Russian. After the language packs are installed it works without internet. SwiftUI, iOS 18 or later, iPhone and iPad, no third-party code.
 
-This is a full Xcode project. Open `Mostik.xcodeproj` in Xcode 26 or later.
+**Status:** this is a complete Xcode project. Open `Mostik.xcodeproj` in Xcode 26 or later.
 
 ## Building without a Mac
 
