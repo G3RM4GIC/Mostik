@@ -1,6 +1,6 @@
 import Foundation
 
-/// Uses Apple's Translation framework for on-device translation.
+/// On-device translation using Apple's Translation framework.
 final class AppleTranslator {
-    // Implementation
+    // Apple Translation implementation
 }
