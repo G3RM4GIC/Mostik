@@ -2,6 +2,7 @@ import SwiftUI
 
 struct CameraView: View {
     var body: some View {
-        Text("Camera translation view")
+        // Camera-based text translation
+        Text("Camera Translator")
     }
 }
