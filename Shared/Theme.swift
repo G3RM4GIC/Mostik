@@ -1,6 +1,10 @@
-// Theme.swift
 import SwiftUI
+import UIKit
 
+/// Colours shared by the app and its widgets.
+///
+/// Blue marks the original and orange the translation.
 enum Theme {
-    static let accent = Color.blue
+    static let original = Color.blue
+    static let translation = Color.orange
 }

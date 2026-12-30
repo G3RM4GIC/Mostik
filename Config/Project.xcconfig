@@ -1,2 +1,3 @@
-// Project config
+// Project configuration
 PRODUCT_NAME = Mostik
+APP_GROUP_ID = group.com.mostik.app
