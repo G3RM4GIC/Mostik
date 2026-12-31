@@ -1,0 +1,31 @@
+// ─────────────────────────────────────────────────────────────────────────────
+//  Everything you have to personalise is in this one file.
+// ─────────────────────────────────────────────────────────────────────────────
+
+// 1. Your own bundle identifier. It must be unique in the App Store,
+//    so replace "com.example" with a domain or name of yours.
+APP_BUNDLE_ID = com.example.mostik
+
+// 2. Your Apple Developer Team ID (developer.apple.com > Membership).
+//    You can also leave this empty and pick the team in Xcode
+//    under Signing & Capabilities, once for each target.
+DEVELOPMENT_TEAM =
+
+// 3. The name below the app icon.
+APP_DISPLAY_NAME = Mostik
+
+// 4. The version shown in the App Store, and the build number.
+//    Raise the build number for every upload to App Store Connect.
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+
+// The App Group connects the app with its widgets. It follows your bundle identifier.
+APP_GROUP_ID = group.$(APP_BUNDLE_ID)
+
+// ── Optional: cloud translation through your own server ──────────────────────
+//  People can enter their own DeepL key in the app; nothing is needed here for that.
+//  If you want to pay for everyone instead, never put your key into the app.
+//  Run a small server that adds the key and forwards the request, and enter its address.
+//  In this file // starts a comment, so write the address like this:
+//      CLOUD_PROXY_URL = https:/$()/translate.example.com/v2/translate
+CLOUD_PROXY_URL =

@@ -1,0 +1,842 @@
+{
+ "categories": [
+  {
+   "id": "basics",
+   "symbol": "hand.wave",
+   "phrases": [
+    {
+     "id": "basics-01",
+     "text": {
+      "de": "Guten Tag!",
+      "ru": "Добрый день!",
+      "en": "Hello!"
+     }
+    },
+    {
+     "id": "basics-02",
+     "text": {
+      "de": "Guten Morgen!",
+      "ru": "Доброе утро!",
+      "en": "Good morning!"
+     }
+    },
+    {
+     "id": "basics-03",
+     "text": {
+      "de": "Guten Abend!",
+      "ru": "Добрый вечер!",
+      "en": "Good evening!"
+     }
+    },
+    {
+     "id": "basics-04",
+     "text": {
+      "de": "Auf Wiedersehen!",
+      "ru": "До свидания!",
+      "en": "Goodbye!"
+     }
+    },
+    {
+     "id": "basics-05",
+     "text": {
+      "de": "Bis morgen!",
+      "ru": "До завтра!",
+      "en": "See you tomorrow!"
+     }
+    },
+    {
+     "id": "basics-06",
+     "text": {
+      "de": "Vielen Dank!",
+      "ru": "Большое спасибо!",
+      "en": "Thank you very much!"
+     }
+    },
+    {
+     "id": "basics-07",
+     "text": {
+      "de": "Gern geschehen.",
+      "ru": "Не за что.",
+      "en": "You're welcome."
+     }
+    },
+    {
+     "id": "basics-08",
+     "text": {
+      "de": "Entschuldigung.",
+      "ru": "Извините.",
+      "en": "Excuse me."
+     }
+    },
+    {
+     "id": "basics-09",
+     "text": {
+      "de": "Ja, gern.",
+      "ru": "Да, с удовольствием.",
+      "en": "Yes, please."
+     }
+    },
+    {
+     "id": "basics-10",
+     "text": {
+      "de": "Nein, danke.",
+      "ru": "Нет, спасибо.",
+      "en": "No, thank you."
+     }
+    },
+    {
+     "id": "basics-11",
+     "text": {
+      "de": "Das verstehe ich nicht.",
+      "ru": "Я не понимаю.",
+      "en": "I don't understand."
+     }
+    },
+    {
+     "id": "basics-12",
+     "text": {
+      "de": "Bitte sprechen Sie langsamer.",
+      "ru": "Говорите, пожалуйста, медленнее.",
+      "en": "Please speak more slowly."
+     }
+    },
+    {
+     "id": "basics-13",
+     "text": {
+      "de": "Können Sie das bitte wiederholen?",
+      "ru": "Повторите, пожалуйста.",
+      "en": "Could you repeat that, please?"
+     }
+    },
+    {
+     "id": "basics-14",
+     "text": {
+      "de": "Können Sie das bitte aufschreiben?",
+      "ru": "Напишите это, пожалуйста.",
+      "en": "Could you write that down, please?"
+     }
+    },
+    {
+     "id": "basics-15",
+     "text": {
+      "de": "Bitte sprechen Sie in das Telefon.",
+      "ru": "Говорите, пожалуйста, в телефон.",
+      "en": "Please speak into the phone."
+     }
+    },
+    {
+     "id": "basics-16",
+     "text": {
+      "de": "Einen Moment, bitte.",
+      "ru": "Одну минуту, пожалуйста.",
+      "en": "One moment, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "symbol": "person.2",
+   "phrases": [
+    {
+     "id": "talk-01",
+     "text": {
+      "de": "Wie heißen Sie?",
+      "ru": "Как вас зовут?",
+      "en": "What is your name?"
+     }
+    },
+    {
+     "id": "talk-02",
+     "text": {
+      "de": "Es freut mich, Sie kennenzulernen.",
+      "ru": "Приятно познакомиться.",
+      "en": "Nice to meet you."
+     }
+    },
+    {
+     "id": "talk-03",
+     "text": {
+      "de": "Wie geht es Ihnen?",
+      "ru": "Как у вас дела?",
+      "en": "How are you?"
+     }
+    },
+    {
+     "id": "talk-04",
+     "text": {
+      "de": "Mir geht es gut, danke.",
+      "ru": "У меня всё хорошо, спасибо.",
+      "en": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "talk-05",
+     "text": {
+      "de": "Woher kommen Sie?",
+      "ru": "Откуда вы?",
+      "en": "Where are you from?"
+     }
+    },
+    {
+     "id": "talk-06",
+     "text": {
+      "de": "Ich komme aus Deutschland.",
+      "ru": "Я из Германии.",
+      "en": "I am from Germany."
+     }
+    },
+    {
+     "id": "talk-07",
+     "text": {
+      "de": "Sprechen Sie Deutsch?",
+      "ru": "Вы говорите по-немецки?",
+      "en": "Do you speak German?"
+     }
+    },
+    {
+     "id": "talk-08",
+     "text": {
+      "de": "Sprechen Sie Russisch?",
+      "ru": "Вы говорите по-русски?",
+      "en": "Do you speak Russian?"
+     }
+    },
+    {
+     "id": "talk-09",
+     "text": {
+      "de": "Ich spreche nur wenig Russisch.",
+      "ru": "Я плохо говорю по-русски.",
+      "en": "I speak only a little Russian."
+     }
+    },
+    {
+     "id": "talk-10",
+     "text": {
+      "de": "Was machen Sie beruflich?",
+      "ru": "Кем вы работаете?",
+      "en": "What do you do for a living?"
+     }
+    },
+    {
+     "id": "talk-11",
+     "text": {
+      "de": "Haben Sie Kinder?",
+      "ru": "У вас есть дети?",
+      "en": "Do you have children?"
+     }
+    },
+    {
+     "id": "talk-12",
+     "text": {
+      "de": "Möchten Sie einen Kaffee trinken?",
+      "ru": "Хотите кофе?",
+      "en": "Would you like a coffee?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "symbol": "tram",
+   "phrases": [
+    {
+     "id": "travel-01",
+     "text": {
+      "de": "Wo ist der Bahnhof?",
+      "ru": "Где вокзал?",
+      "en": "Where is the train station?"
+     }
+    },
+    {
+     "id": "travel-02",
+     "text": {
+      "de": "Wo ist die nächste Haltestelle?",
+      "ru": "Где ближайшая остановка?",
+      "en": "Where is the nearest stop?"
+     }
+    },
+    {
+     "id": "travel-03",
+     "text": {
+      "de": "Wie komme ich zum Flughafen?",
+      "ru": "Как добраться до аэропорта?",
+      "en": "How do I get to the airport?"
+     }
+    },
+    {
+     "id": "travel-04",
+     "text": {
+      "de": "Fährt dieser Bus ins Zentrum?",
+      "ru": "Этот автобус идёт в центр?",
+      "en": "Does this bus go to the city centre?"
+     }
+    },
+    {
+     "id": "travel-05",
+     "text": {
+      "de": "Wann fährt der nächste Zug?",
+      "ru": "Когда следующий поезд?",
+      "en": "When does the next train leave?"
+     }
+    },
+    {
+     "id": "travel-06",
+     "text": {
+      "de": "Eine Fahrkarte, bitte.",
+      "ru": "Один билет, пожалуйста.",
+      "en": "One ticket, please."
+     }
+    },
+    {
+     "id": "travel-07",
+     "text": {
+      "de": "Ich habe mich verlaufen.",
+      "ru": "Я не могу найти дорогу.",
+      "en": "I am lost."
+     }
+    },
+    {
+     "id": "travel-08",
+     "text": {
+      "de": "Können Sie mir das auf der Karte zeigen?",
+      "ru": "Покажите, пожалуйста, на карте.",
+      "en": "Can you show me on the map?"
+     }
+    },
+    {
+     "id": "travel-09",
+     "text": {
+      "de": "Ist es weit?",
+      "ru": "Это далеко?",
+      "en": "Is it far?"
+     }
+    },
+    {
+     "id": "travel-10",
+     "text": {
+      "de": "Geradeaus, dann links.",
+      "ru": "Прямо, потом налево.",
+      "en": "Straight ahead, then left."
+     }
+    },
+    {
+     "id": "travel-11",
+     "text": {
+      "de": "Bitte rufen Sie mir ein Taxi.",
+      "ru": "Вызовите мне, пожалуйста, такси.",
+      "en": "Please call me a taxi."
+     }
+    },
+    {
+     "id": "travel-12",
+     "text": {
+      "de": "Bitte halten Sie hier an.",
+      "ru": "Остановите здесь, пожалуйста.",
+      "en": "Please stop here."
+     }
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "symbol": "fork.knife",
+   "phrases": [
+    {
+     "id": "food-01",
+     "text": {
+      "de": "Einen Tisch für zwei Personen, bitte.",
+      "ru": "Столик на двоих, пожалуйста.",
+      "en": "A table for two, please."
+     }
+    },
+    {
+     "id": "food-02",
+     "text": {
+      "de": "Die Speisekarte, bitte.",
+      "ru": "Меню, пожалуйста.",
+      "en": "The menu, please."
+     }
+    },
+    {
+     "id": "food-03",
+     "text": {
+      "de": "Was empfehlen Sie?",
+      "ru": "Что вы посоветуете?",
+      "en": "What do you recommend?"
+     }
+    },
+    {
+     "id": "food-04",
+     "text": {
+      "de": "Ich esse kein Fleisch.",
+      "ru": "Я не ем мясо.",
+      "en": "I don't eat meat."
+     }
+    },
+    {
+     "id": "food-05",
+     "text": {
+      "de": "Ich habe eine Allergie gegen Nüsse.",
+      "ru": "У меня аллергия на орехи.",
+      "en": "I am allergic to nuts."
+     }
+    },
+    {
+     "id": "food-06",
+     "text": {
+      "de": "Ist da Milch drin?",
+      "ru": "Там есть молоко?",
+      "en": "Does it contain milk?"
+     }
+    },
+    {
+     "id": "food-07",
+     "text": {
+      "de": "Ein Glas Wasser, bitte.",
+      "ru": "Стакан воды, пожалуйста.",
+      "en": "A glass of water, please."
+     }
+    },
+    {
+     "id": "food-08",
+     "text": {
+      "de": "Guten Appetit!",
+      "ru": "Приятного аппетита!",
+      "en": "Enjoy your meal!"
+     }
+    },
+    {
+     "id": "food-09",
+     "text": {
+      "de": "Es hat sehr gut geschmeckt.",
+      "ru": "Было очень вкусно.",
+      "en": "It was delicious."
+     }
+    },
+    {
+     "id": "food-10",
+     "text": {
+      "de": "Die Rechnung, bitte.",
+      "ru": "Счёт, пожалуйста.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "symbol": "cart",
+   "phrases": [
+    {
+     "id": "shopping-01",
+     "text": {
+      "de": "Was kostet das?",
+      "ru": "Сколько это стоит?",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "shopping-02",
+     "text": {
+      "de": "Das ist mir zu teuer.",
+      "ru": "Для меня это слишком дорого.",
+      "en": "That is too expensive for me."
+     }
+    },
+    {
+     "id": "shopping-03",
+     "text": {
+      "de": "Kann ich mit Karte zahlen?",
+      "ru": "Можно оплатить картой?",
+      "en": "Can I pay by card?"
+     }
+    },
+    {
+     "id": "shopping-04",
+     "text": {
+      "de": "Haben Sie das in einer anderen Größe?",
+      "ru": "У вас есть другой размер?",
+      "en": "Do you have this in another size?"
+     }
+    },
+    {
+     "id": "shopping-05",
+     "text": {
+      "de": "Kann ich das anprobieren?",
+      "ru": "Можно это примерить?",
+      "en": "Can I try this on?"
+     }
+    },
+    {
+     "id": "shopping-06",
+     "text": {
+      "de": "Ich schaue mich nur um.",
+      "ru": "Я просто смотрю.",
+      "en": "I'm just looking."
+     }
+    },
+    {
+     "id": "shopping-07",
+     "text": {
+      "de": "Ich nehme das.",
+      "ru": "Я это возьму.",
+      "en": "I'll take it."
+     }
+    },
+    {
+     "id": "shopping-08",
+     "text": {
+      "de": "Ich möchte das umtauschen.",
+      "ru": "Я хочу это обменять.",
+      "en": "I would like to exchange this."
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "symbol": "cross.case",
+   "phrases": [
+    {
+     "id": "health-01",
+     "text": {
+      "de": "Ich brauche einen Arzt.",
+      "ru": "Мне нужен врач.",
+      "en": "I need a doctor."
+     }
+    },
+    {
+     "id": "health-02",
+     "text": {
+      "de": "Ich habe Schmerzen.",
+      "ru": "Мне больно.",
+      "en": "I am in pain."
+     }
+    },
+    {
+     "id": "health-03",
+     "text": {
+      "de": "Wo tut es weh?",
+      "ru": "Где болит?",
+      "en": "Where does it hurt?"
+     }
+    },
+    {
+     "id": "health-04",
+     "text": {
+      "de": "Es tut hier weh.",
+      "ru": "Болит здесь.",
+      "en": "It hurts here."
+     }
+    },
+    {
+     "id": "health-05",
+     "text": {
+      "de": "Ich habe Fieber.",
+      "ru": "У меня температура.",
+      "en": "I have a fever."
+     }
+    },
+    {
+     "id": "health-06",
+     "text": {
+      "de": "Mir ist schwindelig.",
+      "ru": "У меня кружится голова.",
+      "en": "I feel dizzy."
+     }
+    },
+    {
+     "id": "health-07",
+     "text": {
+      "de": "Ich nehme regelmäßig Medikamente.",
+      "ru": "Я постоянно принимаю лекарства.",
+      "en": "I take medication regularly."
+     }
+    },
+    {
+     "id": "health-08",
+     "text": {
+      "de": "Ich bin gegen Penicillin allergisch.",
+      "ru": "У меня аллергия на пенициллин.",
+      "en": "I am allergic to penicillin."
+     }
+    },
+    {
+     "id": "health-09",
+     "text": {
+      "de": "Ich habe Diabetes.",
+      "ru": "У меня диабет.",
+      "en": "I have diabetes."
+     }
+    },
+    {
+     "id": "health-10",
+     "text": {
+      "de": "Ich bin schwanger.",
+      "ru": "Я беременна.",
+      "en": "I am pregnant."
+     }
+    },
+    {
+     "id": "health-11",
+     "text": {
+      "de": "Wo ist die nächste Apotheke?",
+      "ru": "Где ближайшая аптека?",
+      "en": "Where is the nearest pharmacy?"
+     }
+    },
+    {
+     "id": "health-12",
+     "text": {
+      "de": "Wie oft muss ich das einnehmen?",
+      "ru": "Как часто это нужно принимать?",
+      "en": "How often do I have to take this?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "emergency",
+   "symbol": "exclamationmark.triangle",
+   "phrases": [
+    {
+     "id": "emergency-01",
+     "text": {
+      "de": "Hilfe!",
+      "ru": "Помогите!",
+      "en": "Help!"
+     }
+    },
+    {
+     "id": "emergency-02",
+     "text": {
+      "de": "Rufen Sie bitte einen Krankenwagen!",
+      "ru": "Вызовите скорую помощь!",
+      "en": "Please call an ambulance!"
+     }
+    },
+    {
+     "id": "emergency-03",
+     "text": {
+      "de": "Rufen Sie bitte die Polizei!",
+      "ru": "Вызовите полицию!",
+      "en": "Please call the police!"
+     }
+    },
+    {
+     "id": "emergency-04",
+     "text": {
+      "de": "Es brennt!",
+      "ru": "Пожар!",
+      "en": "Fire!"
+     }
+    },
+    {
+     "id": "emergency-05",
+     "text": {
+      "de": "Es ist ein Unfall passiert.",
+      "ru": "Произошла авария.",
+      "en": "There has been an accident."
+     }
+    },
+    {
+     "id": "emergency-06",
+     "text": {
+      "de": "Jemand ist bewusstlos.",
+      "ru": "Человек без сознания.",
+      "en": "Someone is unconscious."
+     }
+    },
+    {
+     "id": "emergency-07",
+     "text": {
+      "de": "Ich wurde bestohlen.",
+      "ru": "Меня обокрали.",
+      "en": "I have been robbed."
+     }
+    },
+    {
+     "id": "emergency-08",
+     "text": {
+      "de": "Ich habe meinen Pass verloren.",
+      "ru": "У меня пропал паспорт.",
+      "en": "I have lost my passport."
+     }
+    },
+    {
+     "id": "emergency-09",
+     "text": {
+      "de": "Ich finde mein Kind nicht.",
+      "ru": "Я не могу найти своего ребёнка.",
+      "en": "I can't find my child."
+     }
+    },
+    {
+     "id": "emergency-10",
+     "text": {
+      "de": "Bitte helfen Sie mir.",
+      "ru": "Помогите мне, пожалуйста.",
+      "en": "Please help me."
+     }
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "symbol": "building.columns",
+   "phrases": [
+    {
+     "id": "office-01",
+     "text": {
+      "de": "Ich habe einen Termin.",
+      "ru": "У меня назначена встреча.",
+      "en": "I have an appointment."
+     }
+    },
+    {
+     "id": "office-02",
+     "text": {
+      "de": "Ich brauche einen Dolmetscher.",
+      "ru": "Мне нужен переводчик.",
+      "en": "I need an interpreter."
+     }
+    },
+    {
+     "id": "office-03",
+     "text": {
+      "de": "Welche Unterlagen brauche ich?",
+      "ru": "Какие документы мне нужны?",
+      "en": "Which documents do I need?"
+     }
+    },
+    {
+     "id": "office-04",
+     "text": {
+      "de": "Wo muss ich unterschreiben?",
+      "ru": "Где мне подписать?",
+      "en": "Where do I have to sign?"
+     }
+    },
+    {
+     "id": "office-05",
+     "text": {
+      "de": "Ich möchte das zuerst in Ruhe lesen.",
+      "ru": "Я хочу сначала спокойно это прочитать.",
+      "en": "I would like to read this carefully first."
+     }
+    },
+    {
+     "id": "office-06",
+     "text": {
+      "de": "Bis wann muss ich das abgeben?",
+      "ru": "До какого числа это нужно сдать?",
+      "en": "By when do I have to hand this in?"
+     }
+    },
+    {
+     "id": "office-07",
+     "text": {
+      "de": "Können Sie mir beim Ausfüllen helfen?",
+      "ru": "Помогите мне, пожалуйста, заполнить бланк.",
+      "en": "Can you help me fill this in?"
+     }
+    },
+    {
+     "id": "office-08",
+     "text": {
+      "de": "Wie lange dauert das?",
+      "ru": "Сколько времени это займёт?",
+      "en": "How long does it take?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "symbol": "house",
+   "phrases": [
+    {
+     "id": "home-01",
+     "text": {
+      "de": "Ich habe ein Zimmer reserviert.",
+      "ru": "У меня забронирован номер.",
+      "en": "I have booked a room."
+     }
+    },
+    {
+     "id": "home-02",
+     "text": {
+      "de": "Haben Sie noch ein Zimmer frei?",
+      "ru": "У вас есть свободные номера?",
+      "en": "Do you have a room available?"
+     }
+    },
+    {
+     "id": "home-03",
+     "text": {
+      "de": "Wann gibt es Frühstück?",
+      "ru": "Во сколько завтрак?",
+      "en": "What time is breakfast?"
+     }
+    },
+    {
+     "id": "home-04",
+     "text": {
+      "de": "Wie ist das WLAN-Passwort?",
+      "ru": "Какой пароль от Wi-Fi?",
+      "en": "What is the Wi-Fi password?"
+     }
+    },
+    {
+     "id": "home-05",
+     "text": {
+      "de": "Die Heizung funktioniert nicht.",
+      "ru": "Отопление не работает.",
+      "en": "The heating does not work."
+     }
+    },
+    {
+     "id": "home-06",
+     "text": {
+      "de": "Es gibt kein warmes Wasser.",
+      "ru": "Нет горячей воды.",
+      "en": "There is no hot water."
+     }
+    },
+    {
+     "id": "home-07",
+     "text": {
+      "de": "Wo ist die Toilette?",
+      "ru": "Где туалет?",
+      "en": "Where is the toilet?"
+     }
+    },
+    {
+     "id": "home-08",
+     "text": {
+      "de": "Kommen Sie herein!",
+      "ru": "Проходите, пожалуйста!",
+      "en": "Come in!"
+     }
+    },
+    {
+     "id": "home-09",
+     "text": {
+      "de": "Fühlen Sie sich wie zu Hause.",
+      "ru": "Чувствуйте себя как дома.",
+      "en": "Make yourself at home."
+     }
+    },
+    {
+     "id": "home-10",
+     "text": {
+      "de": "Um wie viel Uhr treffen wir uns?",
+      "ru": "Во сколько мы встретимся?",
+      "en": "What time shall we meet?"
+     }
+    }
+   ]
+  }
+ ]
+}

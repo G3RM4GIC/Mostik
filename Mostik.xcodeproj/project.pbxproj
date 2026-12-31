@@ -1,0 +1,816 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0CE64AA82A8AB65F000DFAED /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */; };
+		3E72C8D96566BF176DF40CF5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B3082FA5929B38D67D0932 /* Theme.swift */; };
+		44511581FCEEC413F573C89A /* MostikWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0806AE1D5F0B73F337C17609 /* MostikWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5E88C8131FEEB4BD0D7A467D /* ListeningActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8F89089DD8C3A9F3124F031 /* ListeningActivity.swift */; };
+		894AA5BF02B466B3F81F70B9 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */; };
+		89C9A4F9FA76CE45F55E81DB /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */; };
+		9FD2287BC8DF4A734075083C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */; };
+		AE49CF027687A19E7D0A6655 /* ListeningActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8F89089DD8C3A9F3124F031 /* ListeningActivity.swift */; };
+		B5AF01C550F02962C14CBBC1 /* MostikWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4DCF3FB72D1120904A1833E1 /* MostikWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C18DF7D3B6D59E87409B86AB /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B3082FA5929B38D67D0932 /* Theme.swift */; };
+		C820C06464E4C41C25FE2D15 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */; };
+		DCCDCCA0EA3E81CD4ED70237 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */; };
+		F16425F8EC120F1FA4FD6B3D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */; };
+		FF415C7B229E49AAB80120BE /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4362C055FFC627314C626095 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 902042E109B98AE613B58BEF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB4144EE51360FBFC3D8F2D3;
+			remoteInfo = MostikWatchWidgets;
+		};
+		AF6522AC2D980C81709DBE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 902042E109B98AE613B58BEF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08D6B21E36D337456F33F631;
+			remoteInfo = Mostik;
+		};
+		FE4952DB0D69826DAC44073D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 902042E109B98AE613B58BEF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 90356F93B1F7C312E2C171F2;
+			remoteInfo = MostikWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		24375794BF91C6170DAAFFC1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B5AF01C550F02962C14CBBC1 /* MostikWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E6A83E6D3435DF7F87C24A9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				44511581FCEEC413F573C89A /* MostikWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0806AE1D5F0B73F337C17609 /* MostikWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MostikWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A7A0D509B8E16ECA2299C6C /* Widgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Widgets-Info.plist"; sourceTree = "<group>"; };
+		10C976A2D0A2D4F5927C58D7 /* Watch-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Watch-Info.plist"; sourceTree = "<group>"; };
+		24CB6299F51236D6EF03E393 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		4DCF3FB72D1120904A1833E1 /* MostikWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MostikWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		50007CB6C2A0520EB49B9F61 /* Widgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widgets.entitlements; sourceTree = "<group>"; };
+		7B03C915A1E62665299001BA /* MostikWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MostikWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7EA42885F2AC9A17FCDF86AB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A3B3082FA5929B38D67D0932 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		BBB56F8C139806E21EB56ED7 /* WatchWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WatchWidgets.entitlements; sourceTree = "<group>"; };
+		C32B466D48F713133FA5A47E /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		C8F89089DD8C3A9F3124F031 /* ListeningActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningActivity.swift; sourceTree = "<group>"; };
+		CB291A564EE8167F757B35C1 /* MostikTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MostikTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDF135B5540E8BE4B9223DC2 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "App-Info.plist"; sourceTree = "<group>"; };
+		DFA2357D947D917956C793E7 /* Watch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Watch.entitlements; sourceTree = "<group>"; };
+		EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F43CA501834AADF577BC8358 /* WatchWidgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "WatchWidgets-Info.plist"; sourceTree = "<group>"; };
+		FEFA71CD5C3F67CA9F724C08 /* Mostik.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mostik.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		08B0B4051000D85067BA0CDD /* Watch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		534BB35AC6DA6A43246F4ADA /* Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		94D6FCAC5211A51578855F59 /* WatchWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		E9B02D7B2D1341BB75A73974 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		F9F1712393F2CF89DF22E8D0 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0CB253395F9FBAA1474E161B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0FA86ED1CC00ADDEBB4DA52E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35CB2A8A3603AAE68DE81C85 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		750B02B824F7E2915BC4C4B1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5B3C8B88B77C45B70F041EF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		020F5AA201092C746059CF21 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				24CB6299F51236D6EF03E393 /* Project.xcconfig */,
+				CDF135B5540E8BE4B9223DC2 /* App-Info.plist */,
+				C32B466D48F713133FA5A47E /* App.entitlements */,
+				0A7A0D509B8E16ECA2299C6C /* Widgets-Info.plist */,
+				50007CB6C2A0520EB49B9F61 /* Widgets.entitlements */,
+				10C976A2D0A2D4F5927C58D7 /* Watch-Info.plist */,
+				DFA2357D947D917956C793E7 /* Watch.entitlements */,
+				F43CA501834AADF577BC8358 /* WatchWidgets-Info.plist */,
+				BBB56F8C139806E21EB56ED7 /* WatchWidgets.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		5E5EEE60D3CD3AFB4F40AE83 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A4FC760C140A1E4A806EE7F4 /* AppGroup.swift */,
+				A3B3082FA5929B38D67D0932 /* Theme.swift */,
+				C8F89089DD8C3A9F3124F031 /* ListeningActivity.swift */,
+				EE87D12601157A6BDE2E25CF /* PrivacyInfo.xcprivacy */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9ACF93843BA39E7FD97EFE11 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FEFA71CD5C3F67CA9F724C08 /* Mostik.app */,
+				0806AE1D5F0B73F337C17609 /* MostikWidgets.appex */,
+				CB291A564EE8167F757B35C1 /* MostikTests.xctest */,
+				7B03C915A1E62665299001BA /* MostikWatch.app */,
+				4DCF3FB72D1120904A1833E1 /* MostikWatchWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CDB30DF4ADF1D27349D4484A = {
+			isa = PBXGroup;
+			children = (
+				7EA42885F2AC9A17FCDF86AB /* README.md */,
+				020F5AA201092C746059CF21 /* Config */,
+				E9B02D7B2D1341BB75A73974 /* App */,
+				5E5EEE60D3CD3AFB4F40AE83 /* Shared */,
+				534BB35AC6DA6A43246F4ADA /* Widgets */,
+				F9F1712393F2CF89DF22E8D0 /* Tests */,
+				08B0B4051000D85067BA0CDD /* Watch */,
+				94D6FCAC5211A51578855F59 /* WatchWidgets */,
+				9ACF93843BA39E7FD97EFE11 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08D6B21E36D337456F33F631 /* Mostik */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0537B7ACF6EF8DF3B67CB8C /* Build configuration list for PBXNativeTarget "Mostik" */;
+			buildPhases = (
+				54BC9FF07DF77CE1FA97F3AB /* Sources */,
+				0FA86ED1CC00ADDEBB4DA52E /* Frameworks */,
+				A24F4CE5122FEBE5FDDB824E /* Resources */,
+				2E6A83E6D3435DF7F87C24A9 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F84563F122FFAD083F4E8BE3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E9B02D7B2D1341BB75A73974 /* App */,
+			);
+			name = Mostik;
+			packageProductDependencies = (
+			);
+			productName = Mostik;
+			productReference = FEFA71CD5C3F67CA9F724C08 /* Mostik.app */;
+			productType = "com.apple.product-type.application";
+		};
+		685AD241E9CDD311B23B8BA2 /* MostikWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91E8C0E2E45FF45141F65FC6 /* Build configuration list for PBXNativeTarget "MostikWatch" */;
+			buildPhases = (
+				475641473240B944FF5683E0 /* Sources */,
+				0CB253395F9FBAA1474E161B /* Frameworks */,
+				3253A54CB4C6AFA41BE07ACA /* Resources */,
+				24375794BF91C6170DAAFFC1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE8661C0A4D679A8D6DB89C4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				08B0B4051000D85067BA0CDD /* Watch */,
+			);
+			name = MostikWatch;
+			packageProductDependencies = (
+			);
+			productName = MostikWatch;
+			productReference = 7B03C915A1E62665299001BA /* MostikWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		90356F93B1F7C312E2C171F2 /* MostikWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 153F41C2D84E54FB7DA95B0F /* Build configuration list for PBXNativeTarget "MostikWidgets" */;
+			buildPhases = (
+				4BFA1A6C39305756348E54F8 /* Sources */,
+				750B02B824F7E2915BC4C4B1 /* Frameworks */,
+				DE26C1C2D3FE78D08D185B62 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				534BB35AC6DA6A43246F4ADA /* Widgets */,
+			);
+			name = MostikWidgets;
+			packageProductDependencies = (
+			);
+			productName = MostikWidgets;
+			productReference = 0806AE1D5F0B73F337C17609 /* MostikWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B599A9C8DF0EB2BCDC1B7BF0 /* MostikTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3ABFB3B6048939DAFA70F0B /* Build configuration list for PBXNativeTarget "MostikTests" */;
+			buildPhases = (
+				263171D09FB055B205D49B52 /* Sources */,
+				E5B3C8B88B77C45B70F041EF /* Frameworks */,
+				663A28EF958A0CE7304B5B88 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEC729CA7FDD5EF4E190342D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F9F1712393F2CF89DF22E8D0 /* Tests */,
+			);
+			name = MostikTests;
+			packageProductDependencies = (
+			);
+			productName = MostikTests;
+			productReference = CB291A564EE8167F757B35C1 /* MostikTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB4144EE51360FBFC3D8F2D3 /* MostikWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EB8237859081A8A55D24839 /* Build configuration list for PBXNativeTarget "MostikWatchWidgets" */;
+			buildPhases = (
+				929740CB61C7FF1FE4BB41AC /* Sources */,
+				35CB2A8A3603AAE68DE81C85 /* Frameworks */,
+				DEFF72354FA7510B6A418FC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				94D6FCAC5211A51578855F59 /* WatchWidgets */,
+			);
+			name = MostikWatchWidgets;
+			packageProductDependencies = (
+			);
+			productName = MostikWatchWidgets;
+			productReference = 4DCF3FB72D1120904A1833E1 /* MostikWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		902042E109B98AE613B58BEF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					08D6B21E36D337456F33F631 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					90356F93B1F7C312E2C171F2 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					B599A9C8DF0EB2BCDC1B7BF0 = {
+						CreatedOnToolsVersion = 26.4;
+						TestTargetID = 08D6B21E36D337456F33F631;
+					};
+					685AD241E9CDD311B23B8BA2 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					EB4144EE51360FBFC3D8F2D3 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+				};
+			};
+			buildConfigurationList = 19A504EC71E31F991F913875 /* Build configuration list for PBXProject "Mostik" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+				ru,
+			);
+			mainGroup = CDB30DF4ADF1D27349D4484A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9ACF93843BA39E7FD97EFE11 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08D6B21E36D337456F33F631 /* Mostik */,
+				90356F93B1F7C312E2C171F2 /* MostikWidgets */,
+				B599A9C8DF0EB2BCDC1B7BF0 /* MostikTests */,
+				685AD241E9CDD311B23B8BA2 /* MostikWatch */,
+				EB4144EE51360FBFC3D8F2D3 /* MostikWatchWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3253A54CB4C6AFA41BE07ACA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FD2287BC8DF4A734075083C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		663A28EF958A0CE7304B5B88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A24F4CE5122FEBE5FDDB824E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F16425F8EC120F1FA4FD6B3D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE26C1C2D3FE78D08D185B62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				894AA5BF02B466B3F81F70B9 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEFF72354FA7510B6A418FC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DCCDCCA0EA3E81CD4ED70237 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		263171D09FB055B205D49B52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		475641473240B944FF5683E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C820C06464E4C41C25FE2D15 /* AppGroup.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BFA1A6C39305756348E54F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89C9A4F9FA76CE45F55E81DB /* AppGroup.swift in Sources */,
+				3E72C8D96566BF176DF40CF5 /* Theme.swift in Sources */,
+				5E88C8131FEEB4BD0D7A467D /* ListeningActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54BC9FF07DF77CE1FA97F3AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CE64AA82A8AB65F000DFAED /* AppGroup.swift in Sources */,
+				C18DF7D3B6D59E87409B86AB /* Theme.swift in Sources */,
+				AE49CF027687A19E7D0A6655 /* ListeningActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		929740CB61C7FF1FE4BB41AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF415C7B229E49AAB80120BE /* AppGroup.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CE8661C0A4D679A8D6DB89C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB4144EE51360FBFC3D8F2D3 /* MostikWatchWidgets */;
+			targetProxy = 4362C055FFC627314C626095 /* PBXContainerItemProxy */;
+		};
+		CEC729CA7FDD5EF4E190342D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08D6B21E36D337456F33F631 /* Mostik */;
+			targetProxy = AF6522AC2D980C81709DBE4E /* PBXContainerItemProxy */;
+		};
+		F84563F122FFAD083F4E8BE3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 90356F93B1F7C312E2C171F2 /* MostikWidgets */;
+			targetProxy = FE4952DB0D69826DAC44073D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CA7F65D106DDE892F7EAB92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		54A8C6913198B3B2FEA2E0E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mostik.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mostik";
+			};
+			name = Release;
+		};
+		58E866EEDC4D2C5AFFEE7BE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/WatchWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		6084FEE653D17B7793A7B77C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mostik.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mostik";
+			};
+			name = Debug;
+		};
+		6C8897D4141B7E9A60A2E629 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9F7CE6F7E36C4DFEA7A07B77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 24CB6299F51236D6EF03E393 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		B3D1E04A801675CBA51560EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 24CB6299F51236D6EF03E393 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		D157D4EFF7346DD8DF74B0CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Watch-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		DF3E15ECFFC72ED69EF4C74B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/WatchWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		E988B4EE3180AEB1C3193655 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Watch.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Watch-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		EE87B4013D2E24B167C675CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Widgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EF07B7423E49C3BD927CDCCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		153F41C2D84E54FB7DA95B0F /* Build configuration list for PBXNativeTarget "MostikWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C8897D4141B7E9A60A2E629 /* Debug */,
+				EE87B4013D2E24B167C675CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19A504EC71E31F991F913875 /* Build configuration list for PBXProject "Mostik" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3D1E04A801675CBA51560EB /* Debug */,
+				9F7CE6F7E36C4DFEA7A07B77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6EB8237859081A8A55D24839 /* Build configuration list for PBXNativeTarget "MostikWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58E866EEDC4D2C5AFFEE7BE9 /* Debug */,
+				DF3E15ECFFC72ED69EF4C74B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		91E8C0E2E45FF45141F65FC6 /* Build configuration list for PBXNativeTarget "MostikWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D157D4EFF7346DD8DF74B0CB /* Debug */,
+				E988B4EE3180AEB1C3193655 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0537B7ACF6EF8DF3B67CB8C /* Build configuration list for PBXNativeTarget "Mostik" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF07B7423E49C3BD927CDCCD /* Debug */,
+				0CA7F65D106DDE892F7EAB92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3ABFB3B6048939DAFA70F0B /* Build configuration list for PBXNativeTarget "MostikTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6084FEE653D17B7793A7B77C /* Debug */,
+				54A8C6913198B3B2FEA2E0E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 902042E109B98AE613B58BEF /* Project object */;
+}
